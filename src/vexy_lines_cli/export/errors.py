@@ -36,9 +36,7 @@ def get_error_suggestion(error_code: str) -> str:
             "(3) Verify accessibility permissions"
         ),
         "OPEN_FAILED": (
-            "Check: (1) File permissions are readable, "
-            "(2) Vexy Lines can open .lines files, "
-            "(3) File is not corrupted"
+            "Check: (1) File permissions are readable, (2) Vexy Lines can open .lines files, (3) File is not corrupted"
         ),
         "WINDOW_TIMEOUT": (
             "Try: "

@@ -94,7 +94,7 @@ Trigger a full render via MCP.
 
 Start the stdio-to-TCP MCP bridge.
 
----
+______________________________________________________________________
 
 ## Export module
 
@@ -106,16 +106,16 @@ from vexy_lines_cli.export.config import ExportConfig
 config = ExportConfig(format="pdf", timeout_multiplier=1.5, max_retries=3)
 ```
 
-| Field | Type | Default | Description |
-|-------|------|---------|-------------|
-| `app_name` | `str` | `"Vexy Lines"` | Application name |
-| `format` | `str` | `"pdf"` | `"pdf"`, `"svg"`, or `"png"` |
-| `poll_interval` | `float` | `0.2` | Seconds between polls |
-| `wait_for_app` | `float` | `20.0` | App launch timeout |
-| `wait_for_file` | `float` | `20.0` | File window timeout |
-| `post_action_delay` | `float` | `0.4` | Pause after each action |
-| `timeout_multiplier` | `float` | `1.0` | Scale all timeouts |
-| `max_retries` | `int` | `3` | Retries per file |
+| Field                | Type    | Default        | Description                  |
+| -------------------- | ------- | -------------- | ---------------------------- |
+| `app_name`           | `str`   | `"Vexy Lines"` | Application name             |
+| `format`             | `str`   | `"pdf"`        | `"pdf"`, `"svg"`, or `"png"` |
+| `poll_interval`      | `float` | `0.2`          | Seconds between polls        |
+| `wait_for_app`       | `float` | `20.0`         | App launch timeout           |
+| `wait_for_file`      | `float` | `20.0`         | File window timeout          |
+| `post_action_delay`  | `float` | `0.4`          | Pause after each action      |
+| `timeout_multiplier` | `float` | `1.0`          | Scale all timeouts           |
+| `max_retries`        | `int`   | `3`            | Retries per file             |
 
 ### VexyLinesExporter
 
@@ -130,7 +130,7 @@ stats = exporter.export(Path("./art/"), Path("./output/"))
 
 Tracks timing and file counts. Call `stats.as_dict()` for a serializable dict or `stats.human_summary()` for a readable string.
 
----
+______________________________________________________________________
 
 ## Automation module
 
@@ -142,7 +142,7 @@ Wraps `osascript` calls for app control: quit, launch, activate, menu items, win
 
 Polls window titles to detect file open and export completion.
 
----
+______________________________________________________________________
 
 ## MCP server
 
@@ -156,7 +156,7 @@ from vexy_lines_cli.mcp_server import serve
 serve(host="127.0.0.1", port=47384)
 ```
 
----
+______________________________________________________________________
 
 ## Utility functions
 

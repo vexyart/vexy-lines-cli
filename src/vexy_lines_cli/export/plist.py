@@ -79,7 +79,9 @@ class PlistManager:
         try:
             self._restore_originals()
         except Exception:
-            logger.warning("Could not restore original preferences. Check defaults for 'com.fontlab.vexy-lines' manually.")
+            logger.warning(
+                "Could not restore original preferences. Check defaults for 'com.fontlab.vexy-lines' manually."
+            )
 
     def _quit_app(self) -> None:
         script = f'tell application "{self.app_name}" to quit'

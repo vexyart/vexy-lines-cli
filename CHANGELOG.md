@@ -1,4 +1,5 @@
 # this_file: CHANGELOG.md
+
 # Changelog
 
 All notable changes to `vexy-lines-cli` are documented here.
@@ -8,6 +9,7 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
 ## [Unreleased]
 
 ### Changed
+
 - Documentation builds now use fly-january 0.4.0 or later (remote theme assets).
 - Documentation builds now use fly-january 0.3.0 or later.
 - PyPI releases use Trusted Publishing (`f0fd6e1`, verified by the 1.0.38 PyPI provenance). The owner must keep the trusted publisher configured for `vexyart/vexy-lines-cli`, workflow `release.yml`, and environment `pypi`.
@@ -18,6 +20,7 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
 ## [1.0.35] — 2026-06-28
 
 ### Added
+
 - `extract-sources` subcommand: extracts the document-level source image and
   all group-level source images in one call.
 - `style-transfer` and `style-video` `--force` / `--cleanup` flags for job
@@ -34,6 +37,7 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
   `claude_desktop_config.json` snippet.
 
 ### Changed
+
 - `export-bundle` now uses the shared `MCPClient` context across all files
   in a batch, reducing app-launch overhead.
 - `style-transfer` and `style-video` delegate rendering to the shared
@@ -42,12 +46,14 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
 - Minimum Python bumped to 3.11 (from 3.9 in older releases).
 
 ### Fixed
+
 - `extract-source` default output path was incorrect when the input path
   contained dots in directory names.
 
 ## [1.0.20] — 2026-05-17
 
 ### Added
+
 - `ai-rename` subcommand: vision-model-assisted layer/fill renaming
   (requires `vexy-lines-cli[ai]`).
 - `interpolate` subcommand: generate one interpolated `.lines` file between
@@ -55,6 +61,7 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
 - `mcp-serve` / `vexy-lines-mcp`: initial MCP stdio bridge release.
 
 ### Changed
+
 - Refactored export pipeline into `export/config.py`, `export/exporter.py`,
   `export/stats.py`, `export/errors.py` for testability.
 - All parser subcommands (`info`, `file-tree`, `extract-*`, `batch-convert`)
@@ -63,6 +70,7 @@ Versions are managed by [hatch-vcs](https://github.com/ofek/hatch-vcs) from git 
 ## [1.0.0] — 2026-03-01
 
 ### Added
+
 - Initial public release on PyPI as `vexy-lines-cli`.
 - Fire-based CLI with `info`, `file-tree`, `extract-source`, `extract-preview`,
   `batch-convert`, `export`, `export-bundle`, `style-transfer`, `style-video`,

@@ -62,12 +62,12 @@ vexy-lines-cli batch-convert --input-dir ./art/ --what source --format jpg
 
 Options:
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--input-dir` | (required) | Directory containing `.lines` files |
-| `--output-dir` | `./output` | Where to write images |
-| `--what` | `preview` | `preview` or `source` |
-| `--format` | `png` | Output image format |
+| Flag           | Default    | Description                         |
+| -------------- | ---------- | ----------------------------------- |
+| `--input-dir`  | (required) | Directory containing `.lines` files |
+| `--output-dir` | `./output` | Where to write images               |
+| `--what`       | `preview`  | `preview` or `source`               |
+| `--format`     | `png`      | Output image format                 |
 
 ## Export command (auto-launches app)
 
@@ -86,16 +86,16 @@ The pipeline quits the app, injects export preferences into macOS defaults, rela
 
 Options:
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--format` | `pdf` | `pdf`, `svg`, or `png` |
-| `--output` | same folder | Destination file or directory |
-| `--dry-run` | `False` | List files without exporting |
-| `--force` | `False` | Re-export even if output exists |
-| `--timeout-multiplier` | `1.0` | Scale all timeouts (range 0.1--10) |
-| `--max-retries` | `3` | Retry attempts per file (range 0--10) |
-| `--say-summary` | `False` | Announce result via macOS text-to-speech |
-| `--verbose` | `False` | Enable debug logging |
+| Flag                   | Default     | Description                              |
+| ---------------------- | ----------- | ---------------------------------------- |
+| `--format`             | `pdf`       | `pdf`, `svg`, or `png`                   |
+| `--output`             | same folder | Destination file or directory            |
+| `--dry-run`            | `False`     | List files without exporting             |
+| `--force`              | `False`     | Re-export even if output exists          |
+| `--timeout-multiplier` | `1.0`       | Scale all timeouts (range 0.1--10)       |
+| `--max-retries`        | `3`         | Retry attempts per file (range 0--10)    |
+| `--say-summary`        | `False`     | Announce result via macOS text-to-speech |
+| `--verbose`            | `False`     | Enable debug logging                     |
 
 ### `export-bundle`
 
@@ -109,14 +109,14 @@ vexy-lines-cli export-bundle artwork.lines --formats pdf,svg --source=False
 
 Options:
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--formats` | `pdf,svg,png` | Comma-separated export formats |
-| `--source` | `True` | Also extract `<stem>-src.jpg` |
-| `--dpi` | current document DPI | Override export DPI |
-| `--render-timeout` | `600.0` | Maximum render wait per document |
-| `--output` | source folder | Destination directory |
-| `--verbose` | `False` | Enable debug logging |
+| Flag               | Default              | Description                      |
+| ------------------ | -------------------- | -------------------------------- |
+| `--formats`        | `pdf,svg,png`        | Comma-separated export formats   |
+| `--source`         | `True`               | Also extract `<stem>-src.jpg`    |
+| `--dpi`            | current document DPI | Override export DPI              |
+| `--render-timeout` | `600.0`              | Maximum render wait per document |
+| `--output`         | source folder        | Destination directory            |
+| `--verbose`        | `False`              | Enable debug logging             |
 
 ## Style commands (app must be running)
 
@@ -138,19 +138,19 @@ vexy-lines-cli style-transfer --style look.lines --images a.jpg b.jpg c.jpg
 
 Options:
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--style` | (required) | Source style `.lines` file |
-| `--end-style` | (none) | End style for interpolation |
-| `--images` | (none) | Explicit list of image paths |
-| `--input-dir` | (none) | Directory of images (jpg, jpeg, png) |
-| `--output-dir` | `./output` | Where to write output |
-| `--format` | `svg` | `svg`, `png`, or `jpg` |
-| `--dpi` | `72` | Document DPI for rendering |
-| `--host` | `127.0.0.1` | MCP server address |
-| `--port` | `47384` | MCP server port |
-| `--force` | `False` | Delete existing job folder and start fresh |
-| `--cleanup` | `False` | Delete job folder after export completes |
+| Flag           | Default     | Description                                |
+| -------------- | ----------- | ------------------------------------------ |
+| `--style`      | (required)  | Source style `.lines` file                 |
+| `--end-style`  | (none)      | End style for interpolation                |
+| `--images`     | (none)      | Explicit list of image paths               |
+| `--input-dir`  | (none)      | Directory of images (jpg, jpeg, png)       |
+| `--output-dir` | `./output`  | Where to write output                      |
+| `--format`     | `svg`       | `svg`, `png`, or `jpg`                     |
+| `--dpi`        | `72`        | Document DPI for rendering                 |
+| `--host`       | `127.0.0.1` | MCP server address                         |
+| `--port`       | `47384`     | MCP server port                            |
+| `--force`      | `False`     | Delete existing job folder and start fresh |
+| `--cleanup`    | `False`     | Delete job folder after export completes   |
 
 ### `style-video`
 
@@ -165,16 +165,16 @@ Requires `vexy-lines-run` (includes PyAV, OpenCV, and resvg).
 
 Options:
 
-| Flag | Type | Default | Description |
-|------|------|---------|-------------|
-| `--style` | `str` | (required) | Source style `.lines` file |
-| `--end-style` | `str` | (none) | End style for interpolation |
-| `--input` | `str` | (required) | Input video path |
-| `--output` | `str` | (none) | Output video path |
-| `--host` | `str` | `127.0.0.1` | MCP server address |
-| `--port` | `int` | `47384` | MCP server port |
-| `--force` | `bool` | `False` | Delete existing job folder and start fresh |
-| `--cleanup` | `bool` | `False` | Delete job folder after export completes |
+| Flag          | Type   | Default     | Description                                |
+| ------------- | ------ | ----------- | ------------------------------------------ |
+| `--style`     | `str`  | (required)  | Source style `.lines` file                 |
+| `--end-style` | `str`  | (none)      | End style for interpolation                |
+| `--input`     | `str`  | (required)  | Input video path                           |
+| `--output`    | `str`  | (none)      | Output video path                          |
+| `--host`      | `str`  | `127.0.0.1` | MCP server address                         |
+| `--port`      | `int`  | `47384`     | MCP server port                            |
+| `--force`     | `bool` | `False`     | Delete existing job folder and start fresh |
+| `--cleanup`   | `bool` | `False`     | Delete job folder after export completes   |
 
 ## AI rename (auto-launches app + needs a vision model)
 
@@ -195,18 +195,18 @@ vexy-lines-cli ai-rename road-12.lines \
 
 Options:
 
-| Flag | Default | Description |
-|------|---------|-------------|
-| `--dpi` | `72` | Render DPI (lower is faster) |
-| `--llm-api-url` | `$VEXY_LINES_LLM_API_URL` | OpenAI-compatible base URL |
-| `--llm-api-key` | `$VEXY_LINES_LLM_API_KEY` | API key |
+| Flag                 | Default                        | Description                        |
+| -------------------- | ------------------------------ | ---------------------------------- |
+| `--dpi`              | `72`                           | Render DPI (lower is faster)       |
+| `--llm-api-url`      | `$VEXY_LINES_LLM_API_URL`      | OpenAI-compatible base URL         |
+| `--llm-api-key`      | `$VEXY_LINES_LLM_API_KEY`      | API key                            |
 | `--llm-model-vision` | `$VEXY_LINES_LLM_MODEL_VISION` | Vision model (describes each fill) |
-| `--llm-model` | `$VEXY_LINES_VLM_MODEL` | Text model (names each layer) |
-| `--workdir` | `<stem>-rename/` | Directory for render artifacts |
-| `--dry-run` | `False` | Compute names but write nothing |
-| `--json-output` | `False` | Print the full plan as JSON |
-| `--host` | `127.0.0.1` | MCP server address |
-| `--port` | `47384` | MCP server port |
+| `--llm-model`        | `$VEXY_LINES_VLM_MODEL`        | Text model (names each layer)      |
+| `--workdir`          | `<stem>-rename/`               | Directory for render artifacts     |
+| `--dry-run`          | `False`                        | Compute names but write nothing    |
+| `--json-output`      | `False`                        | Print the full plan as JSON        |
+| `--host`             | `127.0.0.1`                    | MCP server address                 |
+| `--port`             | `47384`                        | MCP server port                    |
 
 By default the command prints one line per fill (`fill <id>: 'old' -> 'new'  (description)`), one per layer, and the output path. With `--json-output` it prints the full plan dict (keys: `lines_path`, `fills[]`, `layers[]`, `output`, `dry_run`).
 

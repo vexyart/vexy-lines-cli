@@ -37,14 +37,14 @@ vexy-lines-cli mcp-status
 
 ### Parser — no app required
 
-| Command | What it does |
-|---|---|
-| `info <file>` | Show caption, DPI, dimensions, layer/fill/filter counts |
-| `file-tree <file>` | Print the layer/group/fill hierarchy, including image filters |
-| `extract-source <file>` | Save the embedded source image to disk |
-| `extract-sources <file>` | Save the document source plus all group source images |
-| `extract-preview <file>` | Save the embedded preview image to disk |
-| `batch-convert` | Extract preview or source images from a directory of `.lines` files |
+| Command                  | What it does                                                        |
+| ------------------------ | ------------------------------------------------------------------- |
+| `info <file>`            | Show caption, DPI, dimensions, layer/fill/filter counts             |
+| `file-tree <file>`       | Print the layer/group/fill hierarchy, including image filters       |
+| `extract-source <file>`  | Save the embedded source image to disk                              |
+| `extract-sources <file>` | Save the document source plus all group source images               |
+| `extract-preview <file>` | Save the embedded preview image to disk                             |
+| `batch-convert`          | Extract preview or source images from a directory of `.lines` files |
 
 All parser commands accept `--json-output` for machine-readable output.
 
@@ -125,18 +125,18 @@ vexy-lines-cli record-interpolation-screen start.lines end.lines \
 
 Direct JSON-RPC calls to the Vexy Lines embedded server (`localhost:47384`).
 
-| Command | What it does |
-|---|---|
-| `mcp-status` | Check if the MCP server is reachable |
-| `tree` | Print the live document layer tree |
-| `new-document` | Create a new document |
-| `open <file>` | Open a `.lines` file |
-| `add-fill <layer-id> <fill-type>` | Add a fill to a layer |
-| `get-image-filters <fill-id>` | Read a fill's image-filter chain |
-| `set-image-filters <fill-id> <filters-json>` | Replace a fill's image-filter chain |
-| `add-image-filter <fill-id> <filter-type>` | Add one image filter to a fill |
-| `remove-image-filter <fill-id> <index>` | Remove one image filter from a fill |
-| `render` | Trigger a full render |
+| Command                                      | What it does                         |
+| -------------------------------------------- | ------------------------------------ |
+| `mcp-status`                                 | Check if the MCP server is reachable |
+| `tree`                                       | Print the live document layer tree   |
+| `new-document`                               | Create a new document                |
+| `open <file>`                                | Open a `.lines` file                 |
+| `add-fill <layer-id> <fill-type>`            | Add a fill to a layer                |
+| `get-image-filters <fill-id>`                | Read a fill's image-filter chain     |
+| `set-image-filters <fill-id> <filters-json>` | Replace a fill's image-filter chain  |
+| `add-image-filter <fill-id> <filter-type>`   | Add one image filter to a fill       |
+| `remove-image-filter <fill-id> <index>`      | Remove one image filter from a fill  |
+| `render`                                     | Trigger a full render                |
 
 ```bash
 vexy-lines-cli mcp-status
@@ -152,8 +152,8 @@ All MCP commands accept `--host` and `--port` (defaults: `127.0.0.1:47384`).
 
 ### MCP bridge
 
-| Command | What it does |
-|---|---|
+| Command     | What it does                                                     |
+| ----------- | ---------------------------------------------------------------- |
 | `mcp-serve` | Start the stdio-to-TCP bridge (same as running `vexy-lines-mcp`) |
 
 ### AI rename — auto-launches app + needs a vision model

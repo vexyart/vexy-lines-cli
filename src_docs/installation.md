@@ -37,18 +37,18 @@ Video dependencies (PyAV, OpenCV, resvg-py) are included in the base `vexy-lines
 
 ## Installed commands
 
-| Command | What it runs |
-|---------|-------------|
-| `vexy-lines-cli` | CLI interface |
+| Command          | What it runs                   |
+| ---------------- | ------------------------------ |
+| `vexy-lines-cli` | CLI interface                  |
 | `vexy-lines-mcp` | MCP stdio-to-TCP bridge server |
 
 ## Runtime dependencies
 
-| Package | Why |
-|---------|-----|
-| `vexy-lines-apy` | MCP client and style engine |
-| `fire` | CLI framework (subcommand dispatch) |
-| `loguru` | Structured debug logging |
+| Package          | Why                                 |
+| ---------------- | ----------------------------------- |
+| `vexy-lines-apy` | MCP client and style engine         |
+| `fire`           | CLI framework (subcommand dispatch) |
+| `loguru`         | Structured debug logging            |
 
 ## Verify the install
 

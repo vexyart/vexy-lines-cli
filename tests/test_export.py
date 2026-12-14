@@ -258,9 +258,16 @@ class TestErrors:
 
     def test_get_error_suggestion_all_known_codes(self):
         known_codes = [
-            "APP_NOT_FOUND", "OPEN_FAILED", "WINDOW_TIMEOUT",
-            "EXPORT_MENU_TIMEOUT", "SAVE_DIALOG_TIMEOUT", "EXPORT_TIMEOUT",
-            "INVALID_PDF", "FILE_INVALID", "NO_FILES", "USER_INTERRUPT",
+            "APP_NOT_FOUND",
+            "OPEN_FAILED",
+            "WINDOW_TIMEOUT",
+            "EXPORT_MENU_TIMEOUT",
+            "SAVE_DIALOG_TIMEOUT",
+            "EXPORT_TIMEOUT",
+            "INVALID_PDF",
+            "FILE_INVALID",
+            "NO_FILES",
+            "USER_INTERRUPT",
             "PLIST_ERROR",
         ]
         for code in known_codes:
